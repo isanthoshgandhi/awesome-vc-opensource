@@ -185,6 +185,7 @@
 |---|---|---|---|---|
 | [md-aseem/pitch-deck-analyzer](https://github.com/md-aseem/pitch-deck-analyzer) | Python | ⭐ 200+ | 🌱🌿 | AI tool that parses pitch deck PDFs and generates investment analysis |
 | [joelparkerhenderson/pitch-deck](https://github.com/joelparkerhenderson/pitch-deck) | Markdown | ⭐ 1.8K+ | 🌱🌿🚀 | Curated pitch deck advice and structure guide for founders |
+| [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) | JavaScript | ⭐ 0 | 🌱🌿 | Check where early-stage firms accept pitches and which deck formats they request |
 | [rafaecheve/Awesome-Decks](https://github.com/rafaecheve/Awesome-Decks) | Markdown | ⭐ 500+ | 🌍 | Curated list of real startup pitch decks (Airbnb, Uber, Buffer...) |
 | [SixArm/pitch-deck-template](https://github.com/SixArm/pitch-deck-template) | Markdown | ⭐ 300+ | 🌱🌿 | Customizable pitch deck template with slide-by-slide guidance |
 | [deckgo/deckdeckgo](https://github.com/deckgo/deckdeckgo) | TypeScript | ⭐ 1.5K+ | 🌍 | Open-source web presentation editor |

@@ -102,6 +102,15 @@ Real investment memos published by Root Ventures. Learn how professional VCs str
 
 ---
 
+## Investor Outreach
+
+### [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp)
+**Language:** JavaScript | **Stars:** ⭐ 0 | **Stages:** 🌱 🌿
+
+Use the [local research server](https://github.com/FlicLabs/creditable-mcp/tree/main/research) or the command-line search to find official pitch routes, deck requirements and examples of earlier rounds. Check the linked firm page for current instructions before sharing a deck.
+
+---
+
 ## The Winning Pitch Structure
 
 ```
