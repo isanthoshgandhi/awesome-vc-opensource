@@ -48,6 +48,7 @@
 | [chenhe95/VCInvestmentTool](https://github.com/chenhe95/VCInvestmentTool) | Python | ⭐ 200+ | 🌿🚀 | NLP-based startup analysis and investment scoring tool |
 | [octolens/awesome-oss-investors](https://github.com/octolens/awesome-oss-investors) | Markdown | ⭐ 1K+ | 🌍 | Curated list of VCs investing in commercial open-source startups |
 | [swyxio/devtools-angels](https://github.com/swyxio/devtools-angels) | Markdown | ⭐ 500+ | 🌱🌿 | Directory of active angel investors in developer tools |
+| [DPWonder/fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) | Python | ⭐ 0 | 🌱🌿🚀 | Daily U.S. SEC Form D operating startup raises feed, Clay CSV, and MCP server |
 
 ---
 
