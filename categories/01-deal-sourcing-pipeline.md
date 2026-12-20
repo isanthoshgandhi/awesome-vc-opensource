@@ -79,6 +79,19 @@ NLP-powered tool to analyze startups from public data sources. Uses natural lang
 
 ---
 
+### [DPWonder/fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data)
+**Language:** Python | **Stars:** ⭐ 0 | **Stages:** 🌱 🌿 🚀
+
+Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled fund/SPV noise stripped, verified company domains, capital deltas, and open ATS role counts, plus a zero-dependency MIT-licensed Python MCP server and CC BY 4.0 datasets.
+
+**Key features:**
+- Automated Form D & D/A parsing separating operating companies from pooled investment funds
+- Capital delta tracking vs. prior SEC Form D filings and verified homepage domain matching
+- Live Ashby, Greenhouse, Lever, Workable, and SmartRecruiters open role counts
+- Zero-auth JSON/CSV previews, RSS 2.0 feeds, OpenAPI 3.1 spec, and stdlib Python MCP server
+
+---
+
 ## Investor & Deal Directories
 
 ### [octolens/awesome-oss-investors](https://github.com/octolens/awesome-oss-investors)
